@@ -696,8 +696,8 @@ Choose a bot type that matches the signal format you will emit. Parameters are c
 
 ### Market Maker
 
-- Signal: `self.signal(src, sym, quote=value)`
-- Description: Makes a market around a quote price.
+- Signal: `self.signal(src, sym, quote=[bid, ask])`
+- Description: Makes a market around a quote price pair.
 - Mandatory params: `max_position_size`
 - Optional params: `min_spread`, `limit_post_only`, `order_refresh_delay`, `order_min_pct_change`
 

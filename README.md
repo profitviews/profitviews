@@ -38,7 +38,7 @@ Please see [ProfitView Events](https://profitview.net/events) to view recordings
 
 See [ProfitView's Blog](https://profitview.net/blog) for the latest insights:
 
-* **[How to Arbitrage Bitcoin using BlackRock's IBIT ETF and BitMEX Perpetual Futures with ProfitView](https://profitview.net/blog/how-to-arbitrage-bitcoin-using-blackrocks-ibit-etf-and-bitmex-perpetual-futures-with-profitview)** (March 22, 2025) - Learn how to set up profitable arbitrage between traditional and crypto markets
+* **[How to Arbitrage Bitcoin using BlackRock's IBIT ETF and BitMEX Perpetual Futures with ProfitView](https://profitview.net/blog/bitcoin-etf-arbitrage-ibit-bitmex-profitview)** (March 22, 2025) - Learn how to set up profitable arbitrage between traditional and crypto markets
 * **[Multi-Asset Algorithmic Trading with Python: Extending ProfitView Beyond Crypto to OANDA Forex](https://profitview.net/blog/multi-asset-algorithmic-trading-with-python-extending-profitview-beyond-crypto-to-oanda-forex)** (February 13, 2025) - Expand your trading strategies across multiple asset classes
 * **[How I Used DeepSeek to Build a Profitable DeFi Trading Algorithm in One Morning](https://profitview.net/blog/how-i-used-deepseek-to-build-a-profitable-defi-trading-algorithm-in-one-morning)** (January 28, 2025) - Discover how AI can accelerate your trading algorithm development
 
